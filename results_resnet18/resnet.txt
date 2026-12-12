@@ -1,0 +1,35 @@
+Eszköz: cuda | Modell: resnet18
+Osztályok száma: 54 | Train: 5616, Val: 4212, Test: 4212
+Epoch 01/35 | Train Loss: 2.9681 Acc: 0.2831 | Val Loss: 1.9884 Acc: 0.5050
+Epoch 02/35 | Train Loss: 1.2325 Acc: 0.7448 | Val Loss: 1.2254 Acc: 0.7621
+Epoch 03/35 | Train Loss: 0.9233 Acc: 0.8510 | Val Loss: 1.4212 Acc: 0.6973
+Epoch 04/35 | Train Loss: 0.7867 Acc: 0.8944 | Val Loss: 1.1304 Acc: 0.7863
+Epoch 05/35 | Train Loss: 0.7117 Acc: 0.9208 | Val Loss: 1.1300 Acc: 0.8013
+Epoch 06/35 | Train Loss: 0.6724 Acc: 0.9330 | Val Loss: 0.8638 Acc: 0.8763
+Epoch 07/35 | Train Loss: 0.6574 Acc: 0.9352 | Val Loss: 1.0334 Acc: 0.8272
+Epoch 08/35 | Train Loss: 0.6238 Acc: 0.9484 | Val Loss: 1.0396 Acc: 0.8234
+Epoch 09/35 | Train Loss: 0.6173 Acc: 0.9503 | Val Loss: 0.8876 Acc: 0.8699
+Epoch 10/35 | Train Loss: 0.6140 Acc: 0.9487 | Val Loss: 0.9936 Acc: 0.8291
+Epoch 11/35 | Train Loss: 0.5383 Acc: 0.9688 | Val Loss: 0.7493 Acc: 0.9141
+Epoch 12/35 | Train Loss: 0.4832 Acc: 0.9833 | Val Loss: 0.7514 Acc: 0.9098
+Epoch 13/35 | Train Loss: 0.4839 Acc: 0.9838 | Val Loss: 0.7738 Acc: 0.8960
+Epoch 14/35 | Train Loss: 0.4790 Acc: 0.9834 | Val Loss: 0.7491 Acc: 0.9027
+Epoch 15/35 | Train Loss: 0.4802 Acc: 0.9829 | Val Loss: 0.7088 Acc: 0.9217
+Epoch 16/35 | Train Loss: 0.4691 Acc: 0.9870 | Val Loss: 0.8085 Acc: 0.8891
+Epoch 17/35 | Train Loss: 0.4670 Acc: 0.9872 | Val Loss: 0.7473 Acc: 0.9074
+Epoch 18/35 | Train Loss: 0.4806 Acc: 0.9818 | Val Loss: 0.9366 Acc: 0.8471
+Epoch 19/35 | Train Loss: 0.4776 Acc: 0.9843 | Val Loss: 0.7432 Acc: 0.9057
+Epoch 20/35 | Train Loss: 0.4596 Acc: 0.9874 | Val Loss: 0.7841 Acc: 0.8974
+Epoch 21/35 | Train Loss: 0.4412 Acc: 0.9915 | Val Loss: 0.7217 Acc: 0.9136
+Epoch 22/35 | Train Loss: 0.4397 Acc: 0.9920 | Val Loss: 0.7089 Acc: 0.9152
+Early stopping aktiválva a(z) 22. epoch után.
+
+==================================================
+VÉGLEGES TESZT EREDMÉNYEK (resnet18)
+Test Loss: 0.8312 | Accuracy: 0.8796
+Macro Precision: 0.9034 | Recall: 0.8796 | F1-score: 0.8802
+==================================================
+  -> Tiszta (clean) teszt pontosság: 0.9383 (162 minta)
+  -> Zajos (augmented) teszt pontosság: 0.8773 (4050 minta)
+
+Minden ábra, riport és súlyfájl elmentve ide: results_resnet18/

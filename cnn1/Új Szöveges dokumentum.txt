@@ -1,0 +1,47 @@
+Eszköz: cuda | Modell: baseline_cnn
+Osztályok száma: 54 | Train: 5616, Val: 4212, Test: 4212
+Epoch 01/35 | Train Loss: 3.9937 Acc: 0.0267 | Val Loss: 4.2823 Acc: 0.0268
+Epoch 02/35 | Train Loss: 3.8847 Acc: 0.0342 | Val Loss: 4.2538 Acc: 0.0589
+Epoch 03/35 | Train Loss: 3.7909 Acc: 0.0552 | Val Loss: 4.1364 Acc: 0.0845
+Epoch 04/35 | Train Loss: 3.6569 Acc: 0.0746 | Val Loss: 3.8458 Acc: 0.0959
+Epoch 05/35 | Train Loss: 3.5176 Acc: 0.1059 | Val Loss: 3.7610 Acc: 0.1429
+Epoch 06/35 | Train Loss: 3.3430 Acc: 0.1419 | Val Loss: 3.6908 Acc: 0.1683
+Epoch 07/35 | Train Loss: 3.1520 Acc: 0.1891 | Val Loss: 3.7190 Acc: 0.1921
+Epoch 08/35 | Train Loss: 2.9423 Acc: 0.2461 | Val Loss: 3.3677 Acc: 0.2837
+Epoch 09/35 | Train Loss: 2.7091 Acc: 0.3102 | Val Loss: 3.4111 Acc: 0.2723
+Epoch 10/35 | Train Loss: 2.4993 Acc: 0.3725 | Val Loss: 3.0269 Acc: 0.3426
+Epoch 11/35 | Train Loss: 2.2769 Acc: 0.4462 | Val Loss: 2.9125 Acc: 0.3687
+Epoch 12/35 | Train Loss: 2.1024 Acc: 0.4995 | Val Loss: 2.7402 Acc: 0.4038
+Epoch 13/35 | Train Loss: 1.9225 Acc: 0.5662 | Val Loss: 2.7986 Acc: 0.4176
+Epoch 14/35 | Train Loss: 1.7726 Acc: 0.6118 | Val Loss: 2.5949 Acc: 0.4233
+Epoch 15/35 | Train Loss: 1.6407 Acc: 0.6576 | Val Loss: 2.2559 Acc: 0.4877
+Epoch 16/35 | Train Loss: 1.5476 Acc: 0.6907 | Val Loss: 2.3285 Acc: 0.4893
+Epoch 17/35 | Train Loss: 1.4514 Acc: 0.7247 | Val Loss: 2.1530 Acc: 0.5446
+Epoch 18/35 | Train Loss: 1.3785 Acc: 0.7429 | Val Loss: 2.2072 Acc: 0.5266
+Epoch 19/35 | Train Loss: 1.3168 Acc: 0.7699 | Val Loss: 2.0070 Acc: 0.5624
+Epoch 20/35 | Train Loss: 1.2530 Acc: 0.7981 | Val Loss: 1.9618 Acc: 0.5954
+Epoch 21/35 | Train Loss: 1.2171 Acc: 0.8077 | Val Loss: 1.7903 Acc: 0.6175
+Epoch 22/35 | Train Loss: 1.1735 Acc: 0.8237 | Val Loss: 1.6342 Acc: 0.6460
+Epoch 23/35 | Train Loss: 1.1281 Acc: 0.8312 | Val Loss: 1.7225 Acc: 0.6610
+Epoch 24/35 | Train Loss: 1.0954 Acc: 0.8451 | Val Loss: 1.9108 Acc: 0.6208
+Epoch 25/35 | Train Loss: 1.0676 Acc: 0.8551 | Val Loss: 1.7440 Acc: 0.6493
+Epoch 26/35 | Train Loss: 1.0584 Acc: 0.8638 | Val Loss: 1.5505 Acc: 0.7018
+Epoch 27/35 | Train Loss: 1.0328 Acc: 0.8666 | Val Loss: 1.4873 Acc: 0.6968
+Epoch 28/35 | Train Loss: 0.9818 Acc: 0.8828 | Val Loss: 1.4351 Acc: 0.7253
+Epoch 29/35 | Train Loss: 0.9960 Acc: 0.8786 | Val Loss: 1.4476 Acc: 0.7412
+Epoch 30/35 | Train Loss: 0.9683 Acc: 0.8835 | Val Loss: 1.4681 Acc: 0.7203
+Epoch 31/35 | Train Loss: 0.9525 Acc: 0.8907 | Val Loss: 1.6779 Acc: 0.6785
+Epoch 32/35 | Train Loss: 0.9333 Acc: 0.9008 | Val Loss: 1.3511 Acc: 0.7775
+Epoch 33/35 | Train Loss: 0.9254 Acc: 0.9017 | Val Loss: 1.2910 Acc: 0.7749
+Epoch 34/35 | Train Loss: 0.8990 Acc: 0.9115 | Val Loss: 1.3458 Acc: 0.7612
+Epoch 35/35 | Train Loss: 0.8929 Acc: 0.9111 | Val Loss: 1.2814 Acc: 0.7673
+
+==================================================
+VÉGLEGES TESZT EREDMÉNYEK (baseline_cnn)
+Test Loss: 1.4927 | Accuracy: 0.6861
+Macro Precision: 0.7450 | Recall: 0.6861 | F1-score: 0.6883
+==================================================
+  -> Tiszta (clean) teszt pontosság: 0.7840 (162 minta)
+  -> Zajos (augmented) teszt pontosság: 0.6822 (4050 minta)
+
+Minden ábra, riport és súlyfájl elmentve ide: cnn/

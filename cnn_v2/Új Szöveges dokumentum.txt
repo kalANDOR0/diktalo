@@ -1,0 +1,50 @@
+[WARNING] failed to run offload-arch: binary not found.
+Eszköz: cuda | Modell: baseline_cnn
+Osztályok száma: 54 | Train: 5616, Val: 4212, Test: 4212
+Epoch 01/55 | Train Loss: 3.3631 Acc: 0.1788 | Val Loss: 2.8000 Acc: 0.2559
+Epoch 02/55 | Train Loss: 1.5689 Acc: 0.6774 | Val Loss: 1.4800 Acc: 0.6826
+Epoch 03/55 | Train Loss: 0.9702 Acc: 0.8645 | Val Loss: 1.4925 Acc: 0.6788
+Epoch 04/55 | Train Loss: 0.7929 Acc: 0.9183 | Val Loss: 1.0523 Acc: 0.8293
+Epoch 05/55 | Train Loss: 0.7119 Acc: 0.9402 | Val Loss: 1.1497 Acc: 0.7953
+Epoch 06/55 | Train Loss: 0.6695 Acc: 0.9525 | Val Loss: 0.9514 Acc: 0.8689
+Epoch 07/55 | Train Loss: 0.6171 Acc: 0.9697 | Val Loss: 1.1097 Acc: 0.8191
+Epoch 08/55 | Train Loss: 0.6072 Acc: 0.9690 | Val Loss: 0.9258 Acc: 0.8668
+Epoch 09/55 | Train Loss: 0.5874 Acc: 0.9749 | Val Loss: 1.0498 Acc: 0.8291
+Epoch 10/55 | Train Loss: 0.5753 Acc: 0.9777 | Val Loss: 0.9127 Acc: 0.8818
+Epoch 11/55 | Train Loss: 0.5544 Acc: 0.9815 | Val Loss: 0.8152 Acc: 0.9190
+Epoch 12/55 | Train Loss: 0.5494 Acc: 0.9836 | Val Loss: 0.8589 Acc: 0.8839
+Epoch 13/55 | Train Loss: 0.5402 Acc: 0.9833 | Val Loss: 0.8489 Acc: 0.9103
+Epoch 14/55 | Train Loss: 0.5452 Acc: 0.9817 | Val Loss: 0.8837 Acc: 0.8858
+Epoch 15/55 | Train Loss: 0.5291 Acc: 0.9849 | Val Loss: 0.7684 Acc: 0.9179
+Epoch 16/55 | Train Loss: 0.5343 Acc: 0.9852 | Val Loss: 0.8126 Acc: 0.9155
+Epoch 17/55 | Train Loss: 0.5135 Acc: 0.9897 | Val Loss: 0.8032 Acc: 0.9067
+Epoch 18/55 | Train Loss: 0.5026 Acc: 0.9927 | Val Loss: 0.7776 Acc: 0.9195
+Epoch 19/55 | Train Loss: 0.4981 Acc: 0.9927 | Val Loss: 0.7954 Acc: 0.9186
+Epoch 20/55 | Train Loss: 0.4827 Acc: 0.9945 | Val Loss: 0.7679 Acc: 0.9300
+Epoch 21/55 | Train Loss: 0.4776 Acc: 0.9929 | Val Loss: 0.8068 Acc: 0.9122
+Epoch 22/55 | Train Loss: 0.4681 Acc: 0.9959 | Val Loss: 0.7558 Acc: 0.9278
+Epoch 23/55 | Train Loss: 0.4654 Acc: 0.9955 | Val Loss: 0.7527 Acc: 0.9433
+Epoch 24/55 | Train Loss: 0.4675 Acc: 0.9959 | Val Loss: 0.7765 Acc: 0.9326
+Epoch 25/55 | Train Loss: 0.4656 Acc: 0.9959 | Val Loss: 0.7569 Acc: 0.9430
+Epoch 26/55 | Train Loss: 0.4659 Acc: 0.9950 | Val Loss: 0.7165 Acc: 0.9442
+Epoch 27/55 | Train Loss: 0.4617 Acc: 0.9977 | Val Loss: 0.7767 Acc: 0.9402
+Epoch 28/55 | Train Loss: 0.4599 Acc: 0.9966 | Val Loss: 0.7590 Acc: 0.9285
+Epoch 29/55 | Train Loss: 0.4580 Acc: 0.9966 | Val Loss: 0.7229 Acc: 0.9554
+Epoch 30/55 | Train Loss: 0.4615 Acc: 0.9972 | Val Loss: 0.7543 Acc: 0.9433
+Epoch 31/55 | Train Loss: 0.4561 Acc: 0.9966 | Val Loss: 0.7421 Acc: 0.9475
+Epoch 32/55 | Train Loss: 0.4472 Acc: 0.9984 | Val Loss: 0.7408 Acc: 0.9459
+Epoch 33/55 | Train Loss: 0.4422 Acc: 0.9982 | Val Loss: 0.7237 Acc: 0.9539
+Epoch 34/55 | Train Loss: 0.4458 Acc: 0.9973 | Val Loss: 0.7301 Acc: 0.9492
+Epoch 35/55 | Train Loss: 0.4392 Acc: 0.9993 | Val Loss: 0.7616 Acc: 0.9421
+Epoch 36/55 | Train Loss: 0.4399 Acc: 0.9991 | Val Loss: 0.7438 Acc: 0.9490
+Early stopping aktiválva a(z) 36. epoch után.
+
+==================================================
+VÉGLEGES TESZT EREDMÉNYEK (baseline_cnn)
+Test Loss: 0.9058 | Accuracy: 0.9081
+Macro Precision: 0.9187 | Recall: 0.9081 | F1-score: 0.9066
+==================================================
+  -> Tiszta (clean) teszt pontosság: 0.9506 (162 minta)
+  -> Zajos (augmented) teszt pontosság: 0.9064 (4050 minta)
+
+Minden ábra, riport és súlyfájl elmentve ide: cnn/
